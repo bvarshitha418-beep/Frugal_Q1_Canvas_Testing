@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 2rem; color: #202124; }
+main { max-width: 900px; margin: auto; }
+section { border: 1px solid #d7dce2; border-radius: 10px; padding: 1rem; margin: 1rem 0; }
+.product-list { display: flex; gap: 1rem; flex-wrap: wrap; }
+.product-card { border: 1px solid #c8ced6; border-radius: 8px; padding: 1rem; min-width: 150px; }
+button { padding: .55rem .8rem; cursor: pointer; }
+canvas { max-width: 100%; border: 1px solid #d7dce2; }
