@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog and Cart Micro-Frontend Demo</title>
+</head>
+<body>
+  <main>
+    <h1>Store demo</h1>
+    <section id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Catalog</h2>
+      <p id="catalog-status" role="status">Loading products…</p>
+      <div id="product-list" class="product-list"></div>
+    </section>
+    <section id="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Cart <span id="cart-count">0</span></h2>
+      <ul id="cart-items"></ul>
+    </section>
+    <section aria-label="Canvas status">
+      <canvas id="status-canvas" width="600" height="90"></canvas>
+    </section>
+  </main>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "frugal-q1-canvas-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite --host 127.0.0.1",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "vite": "^6.0.5"
+  }
+}
